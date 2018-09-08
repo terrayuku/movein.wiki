@@ -7,4 +7,4 @@ From the book by _Keith Abraham_ he defines Why What How When by the following d
 
 Most people live by doing what everyone does, go where everyone goes, and achieves what everyone achieves, but they never take time to be more inquisitive, want to see what is around the corner, see what is possible, probable or potential. 
 
-You need to take time define you **Why**, clarify your **What**, determine you **How** and decide on **When** you want to achieve your goal by.  
+You need to take time define your **Why**, clarify your **What**, determine your **How** and decide on **When** you want to achieve your goal by.  
